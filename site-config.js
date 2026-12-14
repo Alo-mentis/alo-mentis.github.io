@@ -1,6 +1,7 @@
-// Update these values before publishing. Leave a field blank to keep it hidden.
 window.PORTFOLIO_CONFIG = {
-  displayName: "",
-  githubUsername: "",
+  displayName: "Andrew Obrzut",
+  githubUsername: "alo-mentis",
+  portfolioRepo: "alo-mentis.github.io",
+  codeReviewUrl: "",
   email: ""
 };
