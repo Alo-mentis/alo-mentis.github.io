@@ -1,124 +1,13 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b101b">
-  <meta name="description" content="A computer science ePortfolio featuring full stack development, algorithms and graphics, and database design, along with projects from across the degree program.">
-  <title>Computer Science Portfolio | CS 499</title>
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="stylesheet" href="styles.css">
-  <script defer src="site-config.js"></script>
-  <script defer src="script.js"></script>
-</head>
-<body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-inner">
-      <a class="brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark">CS</span><span>COMPUTER SCIENCE <span class="brand-caption">PORTFOLIO / CS 499</span></span></a>
-      <button class="mobile-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu ☰</button>
-      <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
-        <a href="#featured">Featured work</a><a href="#more-work">More projects</a><a href="#approach">My approach</a><a class="nav-cta" href="#about">About this portfolio ↗</a>
-      </nav>
-    </div>
-  </header>
+<!DOCTYPE html>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow"><span class="dot" aria-hidden="true"></span> CS 499 / COMPUTER SCIENCE EPORTFOLIO</div>
-          <p class="personal-name" data-person-section hidden style="color:var(--peach);font-size:13px;font-weight:700;margin:18px 0 -12px">Hi, I'm <span data-person-name></span>.</p>
-          <h1 id="hero-title">Building things<br>that <em>make sense.</em></h1>
-          <p class="hero-copy">I’m a computer science student who enjoys turning ideas into useful software. This portfolio brings together work in full stack development, graphics, algorithms, databases, and security.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#featured">Explore featured work <span class="arrow" aria-hidden="true">↗</span></a>
-            <a class="btn btn-outline" href="#more-work">See all projects <span class="arrow" aria-hidden="true">↓</span></a>
-          </div>
-          <p class="hero-note">Course projects, real code, and a clear plan for improvement.</p>
-        </div>
-        <div class="hero-art" aria-hidden="true">
-          <div class="art-orbit"></div>
-          <div class="editor-window">
-            <div class="window-bar"><i></i><i></i><i></i><span class="window-title">portfolio / approach.js</span></div>
-            <div class="window-body">
-              <div class="window-numbers">01<br>02<br>03<br>04<br>05<br>06<br>07<br>08<br>09</div>
-              <div class="code-lines">
-                <div><span class="purple">const</span> <span class="blue">developer</span> <span class="white">= {</span></div>
-                <div>  <span class="mint">focus</span><span class="white">:</span> <span class="orange">"useful software"</span><span class="white">,</span></div>
-                <div>  <span class="mint">skills</span><span class="white">: [</span></div>
-                <div>    <span class="orange">"full stack"</span><span class="white">,</span></div>
-                <div>    <span class="orange">"algorithms"</span><span class="white">,</span></div>
-                <div>    <span class="orange">"databases"</span></div>
-                <div>  <span class="white">],</span></div>
-                <div>  <span class="mint">method</span><span class="white">:</span> <span class="orange">"build, test, improve"</span></div>
-                <div><span class="white">};</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="float-card top"><span class="float-label">Capstone focus</span><strong>03 <span style="font-size:12px;font-weight:650">projects</span></strong><small>Design · Algorithms · Data</small></div>
-          <div class="float-card bottom"><span class="float-label">The bigger picture</span><strong>11 repositories</strong><small>Across the CS program</small><div class="art-bars"><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="featured" aria-labelledby="featured-heading">
-      <div class="container">
-        <div class="section-top">
-          <div><span class="section-kicker">01 / FEATURED WORK</span><h2 id="featured-heading">Three projects. Three areas of growth.</h2><p class="section-intro">These projects are the focus of my CS 499 enhancement plan. Each case study shows what I built and what I plan to improve.</p></div>
-        </div>
-        <div class="featured-grid">
-          <article class="project-card">
-            <div class="project-visual visual-travel" aria-hidden="true"><span class="visual-label">SOFTWARE ENGINEERING</span><div class="travel-board"><div class="board-header"><span>travlr.</span><span style="font-size:9px;letter-spacing:.01em">EXPLORE</span></div><div class="board-hero"></div><div class="board-lines"><span></span><span></span><span></span></div></div></div>
-            <div class="project-content"><div class="card-meta"><span>CS 465</span><span class="status">Enhancement planned</span></div><h3>Travlr Getaways</h3><p>A travel site with an Angular administration interface, REST API, and MongoDB data. I plan to strengthen validation, testing, and the admin experience.</p><div class="tag-row"><span class="tag">Angular</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div><a class="card-link" href="projects/cs465.html">View case study <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-card">
-            <div class="project-visual visual-graphics" aria-hidden="true"><span class="visual-label">ALGORITHMS &amp; DATA STRUCTURES</span><div class="graphics-grid"></div><div class="graphic-ring"></div><div class="scene-object"></div></div>
-            <div class="project-content"><div class="card-meta"><span>CS 330</span><span class="status">Enhancement planned</span></div><h3>OpenGL 3D Scene</h3><p>An interactive scene built with C++ and OpenGL. I plan to explore spatial indexing and visibility checks to make rendering more efficient.</p><div class="tag-row"><span class="tag">C++</span><span class="tag">OpenGL</span><span class="tag">Algorithms</span></div><a class="card-link" href="projects/cs330.html">View case study <span aria-hidden="true">↗</span></a></div>
-          </article>
-          <article class="project-card">
-            <div class="project-visual visual-database" aria-hidden="true"><span class="visual-label">DATABASES</span><div class="data-board"><div class="db-top"><i></i><i></i><i></i></div><div class="db-body"><div class="db-list"><div class="db-row"><i></i><i></i></div><div class="db-row"><i></i><i></i></div><div class="db-row"><i></i><i></i></div><div class="db-row"><i></i><i></i></div></div><div class="db-donut"></div></div></div></div>
-            <div class="project-content"><div class="card-meta"><span>CS 340</span><span class="status">Enhancement planned</span></div><h3>Animal Shelter Dashboard</h3><p>A Python dashboard backed by MongoDB for finding and visualizing rescue dogs. I plan to improve query safety, indexes, and pagination.</p><div class="tag-row"><span class="tag">Python</span><span class="tag">Dash</span><span class="tag">MongoDB</span></div><a class="card-link" href="projects/cs340.html">View case study <span aria-hidden="true">↗</span></a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <div class="outcomes-band" aria-label="Course outcomes">
-      <div class="container outcomes-content"><p><strong>Built around the five CS 499 outcomes.</strong> Working with others, communicating clearly, designing solutions, using modern tools, and thinking about security.</p><div class="outcomes-numbers" aria-label="Outcomes one through five"><span>01</span><span>02</span><span>03</span><span>04</span><span>05</span></div></div>
-    </div>
-
-    <section class="section" id="more-work" aria-labelledby="archive-heading">
-      <div class="container">
-        <div class="section-top"><div><span class="section-kicker">02 / MORE WORK</span><h2 id="archive-heading">Projects beyond the capstone.</h2><p class="section-intro">A look at other assignments that helped me grow across different areas of computer science.</p></div></div>
-        <div class="filters" role="group" aria-label="Filter projects"><button class="filter-btn" data-filter="all" aria-pressed="true">All projects</button><button class="filter-btn" data-filter="software" aria-pressed="false">Software</button><button class="filter-btn" data-filter="systems" aria-pressed="false">Systems</button><button class="filter-btn" data-filter="planning" aria-pressed="false">Design &amp; planning</button></div>
-        <div class="archive-grid">
-          <article class="small-project" data-type="software"><span class="small-index">CS 320</span><h3>Software Testing</h3><p>Java services and unit tests for contacts, tasks, and appointments.</p><div class="small-footer"><span>Java · JUnit</span><a data-repo="CS-320" href="#" hidden>View code ↗</a></div></article>
-          <article class="small-project" data-type="software"><span class="small-index">CS 305</span><h3>Secure Coding</h3><p>Spring Boot checksum endpoint, HTTPS configuration, and dependency review.</p><div class="small-footer"><span>Java · Security</span><a data-repo="CS-305" href="#" hidden>View code ↗</a></div></article>
-          <article class="small-project" data-type="software"><span class="small-index">CS 360</span><h3>TrackR Mobile App</h3><p>Android weight tracking with account data, charts, and progress calculations.</p><div class="small-footer"><span>Android · App design</span><a data-repo="CS360" href="#" hidden>View code ↗</a></div></article>
-          <article class="small-project" data-type="systems"><span class="small-index">CS 350</span><h3>Smart Thermostat</h3><p>A prototype using a state machine, sensors, buttons, LEDs, and UART.</p><div class="small-footer"><span>Python · Embedded</span><a data-repo="CS350" href="#" hidden>View code ↗</a></div></article>
-          <article class="small-project" data-type="software systems"><span class="small-index">CS 370</span><h3>Treasure Hunt AI</h3><p>A pirate game agent trained with deep Q learning to navigate a maze.</p><div class="small-footer"><span>Python · AI</span><a data-repo="CS370" href="#" hidden>View code ↗</a></div></article>
-          <article class="small-project" data-type="planning"><span class="small-index">CS 255</span><h3>DriverPass Design</h3><p>Requirements and system diagrams for a driving lesson platform.</p><div class="small-footer"><span>Analysis · UML</span><a data-repo="CS255" href="#" hidden>View work ↗</a></div></article>
-          <article class="small-project" data-type="planning"><span class="small-index">CS 250</span><h3>Agile Development</h3><p>User stories, sprint reviews, and reflection on Scrum practices.</p><div class="small-footer"><span>Scrum · Collaboration</span><a data-repo="CS250" href="#" hidden>View work ↗</a></div></article>
-          <article class="small-project" data-type="planning systems"><span class="small-index">CS 230</span><h3>Software Architecture</h3><p>Software design and platform evaluation for a game system.</p><div class="small-footer"><span>Architecture · Design</span><a data-repo="CS230" href="#" hidden>View work ↗</a></div></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt" id="approach" aria-labelledby="approach-heading">
-      <div class="container"><span class="section-kicker">03 / HOW I WORK</span><h2 id="approach-heading">Good software starts with good questions.</h2><p class="section-intro">Three habits I have built through coursework and projects.</p>
-        <div class="principles-grid">
-          <div class="principle"><span class="number">01</span><h3>Understand the problem.</h3><p>Before I code, I want to know who will use the software and what it needs to do.</p></div>
-          <div class="principle"><span class="number">02</span><h3>Build with intention.</h3><p>I break problems into manageable parts and make design decisions I can explain.</p></div>
-          <div class="principle"><span class="number">03</span><h3>Test, then improve.</h3><p>I use testing and feedback to find weak spots and make each version more reliable.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="cta-strip" id="about" aria-labelledby="about-heading">
-      <div class="container cta-inner"><div><h2 id="about-heading">This portfolio is a work in progress, and that's the point.</h2><p>The featured case studies document planned CS 499 enhancements. I will add implementation evidence, code reviews, and reflections as the work develops.</p></div><a class="btn btn-primary" href="projects/cs465.html">Start with CS 465 <span aria-hidden="true">↗</span></a></div>
-    </section>
-  </main>
-  <footer class="footer"><div class="container footer-content"><span>© <span data-year>2026</span> Computer Science Portfolio. Made for CS 499.</span><div class="footer-links"><a href="#top">Back to top ↑</a><a data-profile-link href="#" hidden>GitHub profile ↗</a><a data-contact-link href="#" hidden>Contact ↗</a></div></div></footer>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Computer science capstone ePortfolio with professional self assessment and three enhanced projects." name="description"/><meta content="#081622" name="theme-color"/><title>Andrew Obrzut | Portfolio | CS 499 ePortfolio</title><link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/><link href="assets/style.css" rel="stylesheet"/><script defer="" src="site-config.js"></script><script defer="" src="assets/site.js"></script></head><body><a class="skip-link" href="#main">Skip to main content</a><header class="topbar"><div class="shell nav"><a aria-label="Home" class="logo" href="index.html"><span class="logo-mark">CS</span><span>PORTFOLIO<small>COMPUTER SCIENCE · CS 499</small></span></a><button aria-controls="menu" aria-expanded="false" class="navbutton" id="mobileMenuToggle" type="button">Menu</button><nav aria-label="Primary navigation" class="menu" id="menu"><a href="index.html#assessment">Self-assessment</a><a href="index.html#projects">Artifacts</a><a href="index.html#code-review">Code review</a><a href="index.html#coursework">Beyond the capstone</a></nav></div></header><main id="main"><section class="hero"><div class="shell hero-layout"><div><div class="eyebrow">Computer Science Capstone · CS 499</div><h1>Building software<br/>with purpose.</h1><p class="lead">A portfolio of software engineering, algorithms, and database work. These projects show how I moved beyond the first version of an application to think more carefully about design, correctness, performance, and security.</p><p class="small">Professional self-assessment by <span data-display-name="">Andrew Obrzut</span></p><div class="action-row"><a class="button primary" href="#assessment">Read my self-assessment</a><a class="button secondary" href="#projects">Explore the artifacts</a></div></div><div aria-hidden="true" class="hero-art"><div class="art-kicker">DESIGN → TEST → REFINE</div><div class="big-index">03<span style="font-size:2rem;letter-spacing:0">/03</span></div><div><div class="code-line">const focus = <span>"reliable software"</span>;</div><div class="code-line">portfolio.show(<span>growth</span>);</div></div></div></div><div class="shell metrics"><div class="metric"><strong>03</strong><small>Enhanced artifacts</small></div><div class="metric"><strong>03</strong><small>Computer science categories</small></div><div class="metric"><strong>05</strong><small>Program outcomes examined</small></div></div></section>
+<section class="section" id="assessment"><div class="shell"><div class="eyebrow">01 / Formal introduction</div><h2>Professional self-assessment</h2><p class="section-intro">My experience in the program, the skills I can demonstrate, and the direction I want to take next.</p><div class="assessment"><aside aria-label="Assessment sections" class="subnav"><div class="label">In this section</div><a href="#assessment-part-1">Professional direction</a><a href="#assessment-part-2">Collaboration and communication</a><a href="#assessment-part-3">Software engineering and quality</a><a href="#assessment-part-4">Algorithms, data structures, and tradeoffs</a><a href="#assessment-part-5">Databases and security</a><a href="#assessment-part-6">How the portfolio fits together</a><a href="docs/CS499_Professional_Self_Assessment.docx">Download Word version</a></aside><div class="assessment-copy"><div id="assessment-part-1"><section class="assessment-section"><h3>Professional direction</h3><p>My goal is to build reliable software that solves problems people actually face. As I worked through the Computer Science program, I became especially interested in full stack development because it connects what users see with the systems that make an application work. I enjoy understanding the whole process, from gathering requirements to writing code, testing it, and improving the user experience. My CS 499 ePortfolio brings those interests together through three projects that show how my work has developed.</p></section></div>
+<div id="assessment-part-2"><section class="assessment-section"><h3>Collaboration and communication</h3><p>I have learned that a useful technical solution starts with listening and explaining decisions clearly. In CS 250, my Agile presentation and sprint retrospective helped me think about how a team shares progress and adjusts its plans. In CS 255, the DriverPass requirements and design documents gave me practice translating a client's needs into diagrams and specifications that different audiences could understand. Most of my coursework was individual, so I do not see it as a substitute for working on a professional development team. It did give me a foundation for making my work understandable to others and responding constructively to feedback.</p><p>That lesson carried into CS 499. After my instructor explained that basic refactoring was not a substantial enough software engineering enhancement, I changed my approach. Rather than simply cleaning up the Travlr Getaways code, I added a reservation request workflow that touches the customer interface, server, data model, and administrator interface. The feedback helped me connect a design decision to the people who would actually use the software.</p></section></div>
+<div id="assessment-part-3"><section class="assessment-section"><h3>Software engineering and quality</h3><p>The Travlr Getaways enhancement demonstrates how I approach software as a set of connected parts. The customer form, Express API, MongoDB request model, and Angular administration screen each have a separate responsibility. I also added business rules and tests for the request process. Fifteen automated service tests passed, although the full application still needs a local integration walkthrough with MongoDB and Angular. In CS 320, I also built Java service and unit tests for contact, task, and appointment requirements. That earlier testing work made it easier for me to think about valid inputs, edge cases, and maintainable behavior in my capstone.</p></section></div>
+<div id="assessment-part-4"><section class="assessment-section"><h3>Algorithms, data structures, and tradeoffs</h3><p>My CS 330 graphics project reminded me that an algorithm needs to be measured, not just added because it sounds more advanced. I organized scene objects with an octree and used camera visibility checks to avoid drawing objects that cannot be seen. I checked the results against a full scan for 5,000 synthetic objects and several camera positions. The tests support the correctness of the spatial search, but the original scene has only 21 objects, so I would not claim that the change improves its frame rate without profiling. This taught me to compare simpler and more complex solutions and be clear about the tradeoffs.</p></section></div>
+<div id="assessment-part-5"><section class="assessment-section"><h3>Databases and security</h3><p>For CS 340, I improved an animal shelter dashboard that uses Python and MongoDB. Instead of loading every matching animal into memory, the updated design uses bounded pagination, controlled filters, predictable sorting, and defined indexes. I created 1,000 fictional records to exercise the search logic while protecting real shelter information. Thirty six offline tests passed. The next step is to run the dashboard against a live MongoDB test instance and compare query plans before making any performance claims.</p><p>Security has become part of how I evaluate a design. My CS 305 coursework introduced me to protecting data with HTTPS, hashing, and dependency checks. In the capstone, I removed an embedded database password from the public notebook copy, limited data returned by database queries, and kept staff reservation actions behind the existing authentication checks. These choices do not eliminate every risk. They show that I am learning to consider privacy and misuse before treating a feature as finished.</p></section></div>
+<div id="assessment-part-6"><section class="assessment-section"><h3>How the portfolio fits together</h3><p>The three artifacts show different sides of the same professional goal. Travlr Getaways demonstrates feature development across a full stack. The CS 330 scene shows algorithm design and correctness testing. The animal shelter dashboard demonstrates database access and information presentation. Together with the code review, enhancement narratives, and my earlier work in requirements, testing, and secure coding, they show both practical skills and how I make decisions. I want an employer to see the working ideas, the evidence behind them, and the areas I am still improving.</p><p>As I move toward a software development role, I want to build on this foundation through collaborative projects, stronger integration testing, and thoughtful documentation. I am interested in learning from experienced developers and taking on work that requires me to balance usability, performance, and security. This portfolio is not a claim that I have finished learning. It shows how I approach problems and why I am ready to keep growing as a computer science professional.</p></section></div><a class="button ghost" href="docs/CS499_Professional_Self_Assessment.docx">Download self-assessment (Word)</a></div></div></div></section>
+<section class="section alt" id="projects"><div class="shell"><div class="eyebrow">02 / Three enhanced artifacts</div><h2>Selected work</h2><div class="section-intro"><p>Each project includes the original and enhanced source code, a written reflection, examples of the changes, and the limits of the available testing.</p></div><div class="card-grid"><article class="project-card"><span class="category">CS 465 / Software engineering and design</span><h3>Travlr Getaways</h3><p>From browsing travel packages to submitting and reviewing reservation requests.</p><div class="pill-row"><span class="pill">Original + enhanced source</span><span class="pill">Narrative</span></div><a class="card-link" href="projects/cs465.html">Explore case study →</a></article><article class="project-card"><span class="category">CS 330 / Algorithms and data structures</span><h3>3D Scene and Octree</h3><p>Finding visible scene objects with an octree and preserving correct rendering behavior.</p><div class="pill-row"><span class="pill">Original + enhanced source</span><span class="pill">Narrative</span></div><a class="card-link" href="projects/cs330.html">Explore case study →</a></article><article class="project-card"><span class="category">CS 340 / Databases</span><h3>Animal Shelter Dashboard</h3><p>Making shelter records easier to query, review, and visualize at a manageable scale.</p><div class="pill-row"><span class="pill">Original + enhanced source</span><span class="pill">Narrative</span></div><a class="card-link" href="projects/cs340.html">Explore case study →</a></article></div></div></section>
+<section class="section" id="code-review"><div class="shell"><div class="eyebrow">03 / Before the enhancements</div><h2>Code review</h2><div class="thin-grid"><div class="panel"><h3>What the walkthrough covers</h3><p>I review existing behavior and weaknesses in CS 465, CS 330, and CS 340, then explain the planned improvements and how they connect to course outcomes. The code review provides a starting point for the three enhancements.</p></div><div class="video-placeholder"><span class="status">Recording pending</span><h3>Video presentation</h3><p data-video-missing="">The code review recording is not yet included in the public portfolio.</p><a class="button primary hidden" data-video-link="" href="#" rel="noopener noreferrer" target="_blank">Watch code review video</a></div></div></div></section>
+<section class="section alt" id="coursework"><div class="shell"><div class="eyebrow">04 / Beyond the featured artifacts</div><h2>A wider foundation</h2><div class="card-grid"><div class="panel"><span class="category">CS 250 + CS 255</span><h3>Working from requirements</h3><p>Sprint review and retrospective work helped me understand iterative improvement. The DriverPass design documents gave me practice explaining requirements through clear diagrams and written decisions.</p></div><div class="panel"><span class="category">CS 320</span><h3>Testing for reliability</h3><p>Java tests for contact, task, and appointment services strengthened my habit of checking edge cases, validating inputs, and separating implementation from expected behavior.</p></div><div class="panel"><span class="category">CS 305</span><h3>Secure development</h3><p>Coursework involving HTTPS, hashing, and dependency analysis helped me think about how design choices protect both the application and the people using it.</p></div></div></div></section>
+</main><footer class="footer"><div class="shell footer-grid"><span>CS 499 ePortfolio · <span data-display-name="">Andrew Obrzut</span></span><span>Original work, thoughtful enhancements, measurable evidence.</span><a class="hidden" data-email-link="" href="#">Contact</a><a href="index.html">Back to portfolio</a></div></footer></body></html>
