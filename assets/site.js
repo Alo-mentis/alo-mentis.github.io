@@ -4,11 +4,6 @@ const name=(conf.displayName||'Andrew Obrzut').trim();
 document.querySelectorAll('[data-display-name]').forEach(el=>{el.textContent=name});
 const toggle=document.getElementById('mobileMenuToggle'),menu=document.getElementById('menu');
 if(toggle&&menu){toggle.addEventListener('click',()=>{const isOpen=toggle.getAttribute('aria-expanded')==='true';toggle.setAttribute('aria-expanded',String(!isOpen));menu.classList.toggle('open',!isOpen);});menu.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{menu.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));}
-const review=String(conf.codeReviewUrl||'').trim();
-if(review&&/^https:\/\//i.test(review)){
- document.querySelectorAll('[data-video-link]').forEach(el=>{el.href=review;el.classList.remove('hidden')});
- document.querySelectorAll('[data-video-missing]').forEach(el=>el.classList.add('hidden'));
-}
 const email=String(conf.email||'').trim();
 if(email&&/^.+@.+\..+$/.test(email))document.querySelectorAll('[data-email-link]').forEach(el=>{el.href='mailto:'+email;el.classList.remove('hidden')});
 const image=document.querySelector('[data-scene-image]');
